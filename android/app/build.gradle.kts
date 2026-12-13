@@ -14,7 +14,7 @@ if (keystorePropertiesFile.exists()) {
 }
 
 android {
-    namespace = "com.mehbin.do_your_projects"
+    namespace = "com.mco.odooproject"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = "27.0.12077973" // pinned locally; was flutter.ndkVersion (25.0.3, not installed)
 
@@ -29,7 +29,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.mehbin.do_your_projects"
+        applicationId = "com.mco.odooproject"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
